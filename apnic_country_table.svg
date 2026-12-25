@@ -1,18 +1,18 @@
-<svg viewBox="0 0 400 1264" xmlns="http://www.w3.org/2000/svg">
-  <rect width="400" height="1264" fill="#e8d5c1"/>
+<svg viewBox="0 0 400 1292" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="1292" fill="#e8d5c1"/>
 <text x="200.0" y="28" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#3b2a1a">APNIC-Region ASPA Adoption by Country</text>
 <rect x="20" y="45" width="360" height="28" fill="#3f6b66"/>
 <text x="35" y="64" font-family="Arial" font-size="13" font-weight="bold" fill="#f2e8db">Country</text>
 <text x="340" y="64" font-family="Arial" font-size="13" font-weight="bold" fill="#f2e8db">ASNs</text>
 <rect x="20" y="73" width="360" height="28" fill="#f2e8db" stroke="#d3bfa4" stroke-width="0.5"/>
 <text x="35" y="92" font-family="Arial" font-size="12" fill="#3b2a1a">BD</text>
-<text x="340" y="92" font-family="Arial" font-size="12" fill="#3b2a1a">160</text>
+<text x="340" y="92" font-family="Arial" font-size="12" fill="#3b2a1a">161</text>
 <rect x="20" y="101" width="360" height="28" fill="#e8d5c1" stroke="#d3bfa4" stroke-width="0.5"/>
 <text x="35" y="120" font-family="Arial" font-size="12" fill="#3b2a1a">IN</text>
-<text x="340" y="120" font-family="Arial" font-size="12" fill="#3b2a1a">144</text>
+<text x="340" y="120" font-family="Arial" font-size="12" fill="#3b2a1a">145</text>
 <rect x="20" y="129" width="360" height="28" fill="#f2e8db" stroke="#d3bfa4" stroke-width="0.5"/>
 <text x="35" y="148" font-family="Arial" font-size="12" fill="#3b2a1a">AU</text>
-<text x="340" y="148" font-family="Arial" font-size="12" fill="#3b2a1a">133</text>
+<text x="340" y="148" font-family="Arial" font-size="12" fill="#3b2a1a">132</text>
 <rect x="20" y="157" width="360" height="28" fill="#e8d5c1" stroke="#d3bfa4" stroke-width="0.5"/>
 <text x="35" y="176" font-family="Arial" font-size="12" fill="#3b2a1a">PH</text>
 <text x="340" y="176" font-family="Arial" font-size="12" fill="#3b2a1a">65</text>
@@ -26,14 +26,14 @@
 <text x="35" y="260" font-family="Arial" font-size="12" fill="#3b2a1a">NP</text>
 <text x="340" y="260" font-family="Arial" font-size="12" fill="#3b2a1a">41</text>
 <rect x="20" y="269" width="360" height="28" fill="#e8d5c1" stroke="#d3bfa4" stroke-width="0.5"/>
-<text x="35" y="288" font-family="Arial" font-size="12" fill="#3b2a1a">CN</text>
-<text x="340" y="288" font-family="Arial" font-size="12" fill="#3b2a1a">31</text>
+<text x="35" y="288" font-family="Arial" font-size="12" fill="#3b2a1a">HK</text>
+<text x="340" y="288" font-family="Arial" font-size="12" fill="#3b2a1a">33</text>
 <rect x="20" y="297" width="360" height="28" fill="#f2e8db" stroke="#d3bfa4" stroke-width="0.5"/>
-<text x="35" y="316" font-family="Arial" font-size="12" fill="#3b2a1a">HK</text>
-<text x="340" y="316" font-family="Arial" font-size="12" fill="#3b2a1a">27</text>
+<text x="35" y="316" font-family="Arial" font-size="12" fill="#3b2a1a">CN</text>
+<text x="340" y="316" font-family="Arial" font-size="12" fill="#3b2a1a">31</text>
 <rect x="20" y="325" width="360" height="28" fill="#e8d5c1" stroke="#d3bfa4" stroke-width="0.5"/>
 <text x="35" y="344" font-family="Arial" font-size="12" fill="#3b2a1a">SG</text>
-<text x="340" y="344" font-family="Arial" font-size="12" fill="#3b2a1a">27</text>
+<text x="340" y="344" font-family="Arial" font-size="12" fill="#3b2a1a">28</text>
 <rect x="20" y="353" width="360" height="28" fill="#f2e8db" stroke="#d3bfa4" stroke-width="0.5"/>
 <text x="35" y="372" font-family="Arial" font-size="12" fill="#3b2a1a">TH</text>
 <text x="340" y="372" font-family="Arial" font-size="12" fill="#3b2a1a">19</text>
@@ -57,7 +57,7 @@
 <text x="340" y="540" font-family="Arial" font-size="12" fill="#3b2a1a">10</text>
 <rect x="20" y="549" width="360" height="28" fill="#e8d5c1" stroke="#d3bfa4" stroke-width="0.5"/>
 <text x="35" y="568" font-family="Arial" font-size="12" fill="#3b2a1a">JP</text>
-<text x="340" y="568" font-family="Arial" font-size="12" fill="#3b2a1a">8</text>
+<text x="340" y="568" font-family="Arial" font-size="12" fill="#3b2a1a">9</text>
 <rect x="20" y="577" width="360" height="28" fill="#f2e8db" stroke="#d3bfa4" stroke-width="0.5"/>
 <text x="35" y="596" font-family="Arial" font-size="12" fill="#3b2a1a">MN</text>
 <text x="340" y="596" font-family="Arial" font-size="12" fill="#3b2a1a">5</text>
@@ -113,21 +113,24 @@
 <text x="35" y="1072" font-family="Arial" font-size="12" fill="#3b2a1a">CA</text>
 <text x="340" y="1072" font-family="Arial" font-size="12" fill="#3b2a1a">1</text>
 <rect x="20" y="1081" width="360" height="28" fill="#f2e8db" stroke="#d3bfa4" stroke-width="0.5"/>
-<text x="35" y="1100" font-family="Arial" font-size="12" fill="#3b2a1a">VU</text>
+<text x="35" y="1100" font-family="Arial" font-size="12" fill="#3b2a1a">N/A</text>
 <text x="340" y="1100" font-family="Arial" font-size="12" fill="#3b2a1a">1</text>
 <rect x="20" y="1109" width="360" height="28" fill="#e8d5c1" stroke="#d3bfa4" stroke-width="0.5"/>
-<text x="35" y="1128" font-family="Arial" font-size="12" fill="#3b2a1a">SB</text>
+<text x="35" y="1128" font-family="Arial" font-size="12" fill="#3b2a1a">VU</text>
 <text x="340" y="1128" font-family="Arial" font-size="12" fill="#3b2a1a">1</text>
 <rect x="20" y="1137" width="360" height="28" fill="#f2e8db" stroke="#d3bfa4" stroke-width="0.5"/>
-<text x="35" y="1156" font-family="Arial" font-size="12" fill="#3b2a1a">DK</text>
+<text x="35" y="1156" font-family="Arial" font-size="12" fill="#3b2a1a">SB</text>
 <text x="340" y="1156" font-family="Arial" font-size="12" fill="#3b2a1a">1</text>
 <rect x="20" y="1165" width="360" height="28" fill="#e8d5c1" stroke="#d3bfa4" stroke-width="0.5"/>
-<text x="35" y="1184" font-family="Arial" font-size="12" fill="#3b2a1a">CK</text>
+<text x="35" y="1184" font-family="Arial" font-size="12" fill="#3b2a1a">DK</text>
 <text x="340" y="1184" font-family="Arial" font-size="12" fill="#3b2a1a">1</text>
 <rect x="20" y="1193" width="360" height="28" fill="#f2e8db" stroke="#d3bfa4" stroke-width="0.5"/>
-<text x="35" y="1212" font-family="Arial" font-size="12" fill="#3b2a1a">GU</text>
+<text x="35" y="1212" font-family="Arial" font-size="12" fill="#3b2a1a">CK</text>
 <text x="340" y="1212" font-family="Arial" font-size="12" fill="#3b2a1a">1</text>
 <rect x="20" y="1221" width="360" height="28" fill="#e8d5c1" stroke="#d3bfa4" stroke-width="0.5"/>
-<text x="35" y="1240" font-family="Arial" font-size="12" fill="#3b2a1a">KR</text>
+<text x="35" y="1240" font-family="Arial" font-size="12" fill="#3b2a1a">GU</text>
 <text x="340" y="1240" font-family="Arial" font-size="12" fill="#3b2a1a">1</text>
+<rect x="20" y="1249" width="360" height="28" fill="#f2e8db" stroke="#d3bfa4" stroke-width="0.5"/>
+<text x="35" y="1268" font-family="Arial" font-size="12" fill="#3b2a1a">KR</text>
+<text x="340" y="1268" font-family="Arial" font-size="12" fill="#3b2a1a">1</text>
 </svg>
