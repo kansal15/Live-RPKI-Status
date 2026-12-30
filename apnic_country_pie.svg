@@ -1,49 +1,49 @@
 <svg viewBox="0 0 720 832" xmlns="http://www.w3.org/2000/svg">
   <rect width="720" height="832" fill="#e8d5c1"/>
 <text x="360.0" y="30" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" fill="#3b2a1a">APNIC-Region ASPA Adoption by Country</text>
-<text x="360.0" y="52" text-anchor="middle" font-family="Arial" font-size="12" fill="#7a6650">(n=926)</text>
-<path d="M190,431.0 L190.00,281.00 A150,150 0 0,1 326.29,368.35 Z" fill="#c0654b" stroke="#e8d5c1" stroke-width="2"/>
-<text x="245.0" y="345.1" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">18%</text>
-<path d="M190,431.0 L326.29,368.35 A150,150 0 0,1 305.16,527.11 Z" fill="#8a9a5b" stroke="#e8d5c1" stroke-width="2"/>
-<text x="291.1" y="444.5" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">18%</text>
-<path d="M190,431.0 L305.16,527.11 A150,150 0 0,1 185.93,580.94 Z" fill="#3f6b66" stroke="#e8d5c1" stroke-width="2"/>
-<text x="232.0" y="524.0" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">14%</text>
-<path d="M190,431.0 L185.93,580.94 A150,150 0 0,1 121.40,564.40 Z" fill="#d1a24a" stroke="#e8d5c1" stroke-width="2"/>
-<text x="164.7" y="529.8" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">7%</text>
-<path d="M190,431.0 L121.40,564.40 A150,150 0 0,1 81.62,534.70 Z" fill="#7d5a6a" stroke="#e8d5c1" stroke-width="2"/>
-<text x="129.0" y="512.7" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">5%</text>
-<path d="M190,431.0 L81.62,534.70 A150,150 0 0,1 54.57,495.49 Z" fill="#5b7a99" stroke="#e8d5c1" stroke-width="2"/>
-<text x="106.0" y="488.9" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">5%</text>
-<path d="M190,431.0 L54.57,495.49 A150,150 0 0,1 42.07,455.82 Z" fill="#a8763e" stroke="#e8d5c1" stroke-width="2"/>
-<text x="92.7" y="461.7" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">4%</text>
-<path d="M190,431.0 L42.07,455.82 A150,150 0 0,1 40.38,420.32 Z" fill="#6b8f71" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L40.38,420.32 A150,150 0 0,1 46.19,388.34 Z" fill="#c0654b" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L46.19,388.34 A150,150 0 0,1 56.84,361.95 Z" fill="#8a9a5b" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L56.84,361.95 A150,150 0 0,1 66.82,345.40 Z" fill="#3f6b66" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L66.82,345.40 A150,150 0 0,1 76.82,332.56 Z" fill="#d1a24a" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L76.82,332.56 A150,150 0 0,1 87.41,321.57 Z" fill="#7d5a6a" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L87.41,321.57 A150,150 0 0,1 98.25,312.33 Z" fill="#5b7a99" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L98.25,312.33 A150,150 0 0,1 108.20,305.26 Z" fill="#a8763e" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L108.20,305.26 A150,150 0 0,1 117.81,299.51 Z" fill="#6b8f71" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L117.81,299.51 A150,150 0 0,1 127.81,294.50 Z" fill="#c0654b" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L127.81,294.50 A150,150 0 0,1 137.21,290.60 Z" fill="#8a9a5b" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L137.21,290.60 A150,150 0 0,1 145.88,287.64 Z" fill="#3f6b66" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L145.88,287.64 A150,150 0 0,1 150.77,286.22 Z" fill="#d1a24a" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L150.77,286.22 A150,150 0 0,1 154.71,285.21 Z" fill="#7d5a6a" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L154.71,285.21 A150,150 0 0,1 158.68,284.31 Z" fill="#5b7a99" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L158.68,284.31 A150,150 0 0,1 162.67,283.51 Z" fill="#a8763e" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L162.67,283.51 A150,150 0 0,1 166.69,282.82 Z" fill="#6b8f71" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L166.69,282.82 A150,150 0 0,1 170.72,282.24 Z" fill="#c0654b" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L170.72,282.24 A150,150 0 0,1 173.75,281.88 Z" fill="#8a9a5b" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L173.75,281.88 A150,150 0 0,1 176.79,281.58 Z" fill="#3f6b66" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L176.79,281.58 A150,150 0 0,1 179.83,281.35 Z" fill="#d1a24a" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L179.83,281.35 A150,150 0 0,1 181.86,281.22 Z" fill="#7d5a6a" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L181.86,281.22 A150,150 0 0,1 183.89,281.12 Z" fill="#5b7a99" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L183.89,281.12 A150,150 0 0,1 185.93,281.06 Z" fill="#a8763e" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L185.93,281.06 A150,150 0 0,1 187.96,281.01 Z" fill="#6b8f71" stroke="#e8d5c1" stroke-width="2"/>
-<path d="M190,431.0 L187.96,281.01 A150,150 0 0,1 190.00,281.00 Z" fill="#c0654b" stroke="#e8d5c1" stroke-width="2"/>
+<text x="360.0" y="52" text-anchor="middle" font-family="Arial" font-size="12" fill="#7a6650">(n=930)</text>
+<path d="M190,431.0 L190.00,281.00 A150,150 0 0,1 327.64,371.38 Z" fill="#c0654b" stroke="#e8d5c1" stroke-width="2"/>
+<text x="246.0" y="345.7" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">18%</text>
+<path d="M190,431.0 L327.64,371.38 A150,150 0 0,1 303.48,529.09 Z" fill="#8a9a5b" stroke="#e8d5c1" stroke-width="2"/>
+<text x="290.8" y="446.4" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">18%</text>
+<path d="M190,431.0 L303.48,529.09 A150,150 0 0,1 183.92,580.88 Z" fill="#3f6b66" stroke="#e8d5c1" stroke-width="2"/>
+<text x="230.5" y="524.6" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">14%</text>
+<path d="M190,431.0 L183.92,580.88 A150,150 0 0,1 119.88,563.60 Z" fill="#d1a24a" stroke="#e8d5c1" stroke-width="2"/>
+<text x="163.4" y="529.5" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">7%</text>
+<path d="M190,431.0 L119.88,563.60 A150,150 0 0,1 80.59,533.61 Z" fill="#7d5a6a" stroke="#e8d5c1" stroke-width="2"/>
+<text x="128.1" y="512.1" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">5%</text>
+<path d="M190,431.0 L80.59,533.61 A150,150 0 0,1 54.02,494.32 Z" fill="#5b7a99" stroke="#e8d5c1" stroke-width="2"/>
+<text x="105.5" y="488.1" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">5%</text>
+<path d="M190,431.0 L54.02,494.32 A150,150 0 0,1 41.89,454.72 Z" fill="#a8763e" stroke="#e8d5c1" stroke-width="2"/>
+<text x="92.5" y="460.9" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#f2e8db">4%</text>
+<path d="M190,431.0 L41.89,454.72 A150,150 0 0,1 40.45,419.36 Z" fill="#6b8f71" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L40.45,419.36 A150,150 0 0,1 46.43,387.55 Z" fill="#c0654b" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L46.43,387.55 A150,150 0 0,1 57.16,361.33 Z" fill="#8a9a5b" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L57.16,361.33 A150,150 0 0,1 67.18,344.89 Z" fill="#3f6b66" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L67.18,344.89 A150,150 0 0,1 77.18,332.15 Z" fill="#d1a24a" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L77.18,332.15 A150,150 0 0,1 87.76,321.24 Z" fill="#7d5a6a" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L87.76,321.24 A150,150 0 0,1 98.59,312.07 Z" fill="#5b7a99" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L98.59,312.07 A150,150 0 0,1 108.52,305.06 Z" fill="#a8763e" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L108.52,305.06 A150,150 0 0,1 118.09,299.36 Z" fill="#6b8f71" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L118.09,299.36 A150,150 0 0,1 128.07,294.38 Z" fill="#c0654b" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L128.07,294.38 A150,150 0 0,1 137.43,290.51 Z" fill="#8a9a5b" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L137.43,290.51 A150,150 0 0,1 146.06,287.58 Z" fill="#3f6b66" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L146.06,287.58 A150,150 0 0,1 150.93,286.18 Z" fill="#d1a24a" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L150.93,286.18 A150,150 0 0,1 154.86,285.17 Z" fill="#7d5a6a" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L154.86,285.17 A150,150 0 0,1 158.81,284.28 Z" fill="#5b7a99" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L158.81,284.28 A150,150 0 0,1 162.79,283.49 Z" fill="#a8763e" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L162.79,283.49 A150,150 0 0,1 166.79,282.81 Z" fill="#6b8f71" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L166.79,282.81 A150,150 0 0,1 170.80,282.23 Z" fill="#c0654b" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L170.80,282.23 A150,150 0 0,1 173.82,281.88 Z" fill="#8a9a5b" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L173.82,281.88 A150,150 0 0,1 176.84,281.58 Z" fill="#3f6b66" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L176.84,281.58 A150,150 0 0,1 179.87,281.34 Z" fill="#d1a24a" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L179.87,281.34 A150,150 0 0,1 181.90,281.22 Z" fill="#7d5a6a" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L181.90,281.22 A150,150 0 0,1 183.92,281.12 Z" fill="#5b7a99" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L183.92,281.12 A150,150 0 0,1 185.95,281.05 Z" fill="#a8763e" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L185.95,281.05 A150,150 0 0,1 187.97,281.01 Z" fill="#6b8f71" stroke="#e8d5c1" stroke-width="2"/>
+<path d="M190,431.0 L187.97,281.01 A150,150 0 0,1 190.00,281.00 Z" fill="#c0654b" stroke="#e8d5c1" stroke-width="2"/>
 <rect x="400" y="70" width="14" height="14" fill="#c0654b"/>
-<text x="420" y="81" font-family="Arial" font-size="12" fill="#3b2a1a">IN (168)</text>
+<text x="420" y="81" font-family="Arial" font-size="12" fill="#3b2a1a">IN (172)</text>
 <rect x="400" y="94" width="14" height="14" fill="#8a9a5b"/>
 <text x="420" y="105" font-family="Arial" font-size="12" fill="#3b2a1a">BD (166)</text>
 <rect x="400" y="118" width="14" height="14" fill="#3f6b66"/>
